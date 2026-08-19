@@ -1,0 +1,35 @@
+[
+  {
+    "id": "q1",
+    "subject": "Data Structures",
+    "topic": "Sorting Algorithms",
+    "difficulty": 0.35,
+    "ideal_time_sec": 90,
+    "question": "What is the worst-case time complexity of QuickSort when using standard last-element pivot selection?",
+    "options": ["O(n log n)", "O(n²)", "O(n)", "O(log n)"],
+    "correctIndex": 1,
+    "explanation": "When the input array is already sorted, standard last-element pivot selection causes extreme partition imbalance of size 0 and n-1, leading to O(n²) worst-case runtime."
+  },
+  {
+    "id": "q2",
+    "subject": "Operating Systems",
+    "topic": "Deadlocks",
+    "difficulty": 0.65,
+    "ideal_time_sec": 120,
+    "question": "Which of the following conditions is NOT strictly necessary for a system deadlock to persist?",
+    "options": ["Mutual Exclusion", "Hold and Wait", "Preemption", "Circular Wait"],
+    "correctIndex": 2,
+    "explanation": "The required Coffman conditions are Mutual Exclusion, Hold & Wait, No Preemption, and Circular Wait. Allowing preemption actively prevents/breaks deadlocks."
+  },
+  {
+    "id": "q3",
+    "subject": "Algorithms",
+    "topic": "Graph Algorithms",
+    "difficulty": 0.85,
+    "ideal_time_sec": 180,
+    "question": "What is the tightest upper bound time complexity for the Bellman-Ford algorithm on a graph with V vertices and E edges?",
+    "options": ["O(V + E)", "O(V log V)", "O(V * E)", "O(E log V)"],
+    "correctIndex": 2,
+    "explanation": "Bellman-Ford relaxes all E edges (V - 1) times, resulting in a worst-case time complexity of O(V * E)."
+  }
+]
